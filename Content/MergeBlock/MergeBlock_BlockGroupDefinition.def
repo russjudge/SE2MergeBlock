@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7d2e9b40-5c13-4fa8-8e67-3a91c4f00002",
+    "Name": "Merge Block",
+    "Order": 50,
+    "Subcategories": [
+      {
+        "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f08002",
+        "Value": "60ccbebe-d1e2-4ff5-8c01-13b9c711a998"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

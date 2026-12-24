@@ -1,0 +1,230 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Models.BlockModelComponentDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7d2e9b40-5c13-4fa8-8e67-3a91c4f01007",
+    "Model": "{G}7d2e9b40-5c13-4fa8-8e67-3a91c4f01010",
+    "Dummies": {
+      "$DeltaEncoded": true,
+      "Keys": [
+        "7d2e9b40-5c13-4fa8-8e67-3a91c4f09001",
+        "7d2e9b40-5c13-4fa8-8e67-3a91c4f09002"
+      ],
+      "Changed": [
+        {
+          "Kind": "Insert",
+          "Index": 0,
+          "Value": {
+            "Name": "Terminal",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.125,
+                  "Y": 0.125,
+                  "Z": 0.125
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0,
+                  "W": 1
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.51,
+              "Y": 0.51,
+              "Z": 0.51
+            },
+            "Type": "b15d441f-88d0-4722-a377-7adfd75579e7",
+            "SupportingFracture": null,
+            "HighlightSection": {
+              "Id": "TerminalFront"
+            }
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 1,
+          "Value": {
+            "Name": "ParticleEffects",
+            "Transform": {
+              "Transform": {
+                "Position": {
+                  "X": 0.125,
+                  "Y": 0.125,
+                  "Z": 0.125
+                },
+                "Orientation": {
+                  "X": 0,
+                  "Y": 0,
+                  "Z": 0,
+                  "W": 1
+                }
+              },
+              "EulerHint": {
+                "X": 0,
+                "Y": 0,
+                "Z": 0
+              }
+            },
+            "Scale": {
+              "X": 0.2,
+              "Y": 0.2,
+              "Z": 0.2
+            },
+            "Type": "e9f28118-a0cf-4c6c-b6ad-2e0719e6cf5a",
+            "SupportingFracture": null,
+            "HighlightSection": null
+          }
+        }
+      ],
+      "Removed": []
+    },
+    "FractureModel": "{G}7d2e9b40-5c13-4fa8-8e67-3a91c4f01011",
+    "DamagedModel": "{G}7d2e9b40-5c13-4fa8-8e67-3a91c4f01012",
+    "BuildProgressModels": [
+      {
+        "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09010",
+        "Value": {
+          "BuildRatioLowerBound": 0,
+          "Model": "{G}7d2e9b40-5c13-4fa8-8e67-3a91c4f01011",
+          "PartChanges": {
+            "_data": [
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09020",
+                "Value": {
+                  "MeshPart": "PaintedMetalColorable",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09021",
+                "Value": {
+                  "MeshPart": "PaintedMetalDarker",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09022",
+                "Value": {
+                  "MeshPart": "BrushedMetal",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09023",
+                "Value": {
+                  "MeshPart": "PaintedMetalYellow",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09024",
+                "Value": {
+                  "MeshPart": "EmissiveGreen",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09028",
+                "Value": {
+                  "MeshPart": "Scaffold-BrushedMetal",
+                  "ShowPart": null,
+                  "SetMaterial": "4050183d-1340-4643-b8b9-124981f2121d",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09011",
+        "Value": {
+          "BuildRatioLowerBound": 0.3,
+          "Model": null,
+          "PartChanges": {
+            "_data": [
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09030",
+                "Value": {
+                  "MeshPart": "Scaffold-BrushedMetal",
+                  "ShowPart": false,
+                  "SetMaterial": null,
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09031",
+                "Value": {
+                  "MeshPart": "PaintedMetalColorable",
+                  "ShowPart": true,
+                  "SetMaterial": "03a61f23-40d5-48bf-9fed-f9df6540fdf3",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09032",
+                "Value": {
+                  "MeshPart": "PaintedMetalDarker",
+                  "ShowPart": true,
+                  "SetMaterial": "03a61f23-40d5-48bf-9fed-f9df6540fdf3",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              },
+              {
+                "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09033",
+                "Value": {
+                  "MeshPart": "BrushedMetal",
+                  "ShowPart": true,
+                  "SetMaterial": "03a61f23-40d5-48bf-9fed-f9df6540fdf3",
+                  "ResetToSkinMaterial": false,
+                  "ApplyOnlyWhenDamaged": false
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f09012",
+        "Value": {
+          "BuildRatioLowerBound": 1,
+          "Model": "{G}7d2e9b40-5c13-4fa8-8e67-3a91c4f01010",
+          "PartChanges": {
+            "_data": []
+          }
+        }
+      }
+    ]
+  }
+}

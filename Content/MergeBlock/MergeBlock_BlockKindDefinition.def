@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7d2e9b40-5c13-4fa8-8e67-3a91c4f00001",
+    "Name": "Merge Block",
+    "Description": "Joins two ships into one. Bring the connection faces of two Merge Blocks of the same size together (1 m apart for large ones, 0.25 m for small ones): they pull into line and the two grids become a single grid. Switch either block off to part them again. The side with the round lock is the connection face; nothing else can be built onto it. The lights are yellow while the block is ready to connect, green while it is connected and red while it is off. Needs no power.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "7d2e9b40-5c13-4fa8-8e67-3a91c4f08001",
+        "Value": "7d2e9b40-5c13-4fa8-8e67-3a91c4f00002"
+      }
+    ]
+  }
+}
